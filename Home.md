@@ -1,6 +1,6 @@
 trolling <br />
 　component <br />
-　　animation <br />
+　　[animation](https://github.com/stzhyeyun/Task6_GameFramework/wiki/Animator) <br />
 　　　Animator <br />
 　　　State <br />
 　　graphic <br />
