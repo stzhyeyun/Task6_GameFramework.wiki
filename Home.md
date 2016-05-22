@@ -12,25 +12,25 @@ __trolling__ <br />
 　　DisplayComponent <br />
 　__core__ <br />
 　　ColliderManager <br />
-　　Disposer <br />
-　　SceneManager <br />
+　　[Disposer](https://github.com/stzhyeyun/Task6_GameFramework/wiki/Disposer) <br />
+　　[SceneManager](https://github.com/stzhyeyun/Task6_GameFramework/wiki/SceneManager) <br />
 　　TouchManager <br />
-　　Trolling <br />
+　　[Trolling](https://github.com/stzhyeyun/Task6_GameFramework/wiki/Trolling) <br />
 　__event__ <br />
 　　TouchPhase <br />
-　　TrollingEvent <br />
+　　[TrollingEvent](https://github.com/stzhyeyun/Task6_GameFramework/wiki/TrollingEvent) <br />
 　__media__ <br />
 　　Sound <br />
 　　SoundManager <br />
 　__object__ <br />
-　　GameObject <br />
-　　Scene <br />
+　　[GameObject](https://github.com/stzhyeyun/Task6_GameFramework/wiki/GameObject) <br />
+　　[Scene](https://github.com/stzhyeyun/Task6_GameFramework/wiki/Scene) <br />
 　　Stage <br />
 　__rendering__ <br />
-　　Painter <br />
+　　[Painter](https://github.com/stzhyeyun/Task6_GameFramework/wiki/Painter) <br />
 　　Program <br />
 　　RenderState <br />
-　　Texture <br />
+　　[Texture](https://github.com/stzhyeyun/Task6_GameFramework/wiki/Texture) <br />
 　　TriangleData <br />
 　__utils__ <br />
 　　Circle <br />
