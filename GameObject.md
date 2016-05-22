@@ -10,6 +10,7 @@ children : 자식객체를 가지고있는 Vector, 자식이 추가되면 해당
   
 x : GameObject가 부모객체에서 가지는 x값.  
 y : GameObject가 부모객체에서 가지는 y값.  
+z : GameObject가 부모객체에서 가지는 z값.  
 pivot : GameObject의 중심점입니다. 중심점은 PivotType에 존재하는 TOP_LEFT와 CENTER, 두 종류가 있습니다.  
 width : GameObject의 길이.  
 height : GameObject의 높이.  
@@ -17,9 +18,16 @@ scaleX : GameObject의 가로 비율.
 scaleY : GameObject의 세로 비율.  
 rotate : GameObject의 회전각(반시계방향으로 회전합니다.)  
 name : GameObject의 키값으로 사용될 수 있는 이름.  
+red : GameObject에 블랜딩되는 red칼라값.  
+green : GameObject에 블랜딩되는 green칼라값.  
+blue : GameObject에 블랜딩되는 blue칼라값.  
+alpha : GameObject가 부모객체에서 가지는 alpha블랜드의 값.  
+
+tage : GameObject들을 하나의 범주로 묶어줄때 사용하는 문자열, 같은 tag의 GameObject들은 그 특성이 유사하다고 할 수 있음.  
   
+active : GameObject가 enterframe및 각종 연산에서 취급되는지 유무를 판별하게되는 Boolean변수.  
 visable : GameObject의 랜더링의 유무를 판별하는 Boolean변수.  
-colliderRender : GameObject의 components중 Collider가 존재한다면 해당 Collider의 범위를 랜더링할지를 정하는 Boolean변수.  
+colliderRender : GameObject의 components중 Collider가 존재한다면 해당 Collider의 범위를 랜더링할지를 정하는 Boolean변수.(현제는 삭제)  
   
 ## 함수
 ### addComonent(component:Component):void  
