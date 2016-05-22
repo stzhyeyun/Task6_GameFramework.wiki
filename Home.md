@@ -14,6 +14,7 @@ __trolling__ <br />
 　　ColliderManager <br />
 　　[Disposer](https://github.com/stzhyeyun/Task6_GameFramework/wiki/Disposer) <br />
 　　[SceneManager](https://github.com/stzhyeyun/Task6_GameFramework/wiki/SceneManager) <br />
+　　Stage <br />
 　　TouchManager <br />
 　　[Trolling](https://github.com/stzhyeyun/Task6_GameFramework/wiki/Trolling) <br />
 　__event__ <br />
@@ -25,16 +26,21 @@ __trolling__ <br />
 　__object__ <br />
 　　[GameObject](https://github.com/stzhyeyun/Task6_GameFramework/wiki/GameObject) <br />
 　　[Scene](https://github.com/stzhyeyun/Task6_GameFramework/wiki/Scene) <br />
-　　Stage <br />
 　__rendering__ <br />
+　　[BatchData](https://github.com/stzhyeyun/Task6_GameFramework/wiki/BatchData) <br />
+　　ColliderRenderData <br />
 　　[Painter](https://github.com/stzhyeyun/Task6_GameFramework/wiki/Painter) <br />
 　　Program <br />
 　　RenderState <br />
-　　[Texture](https://github.com/stzhyeyun/Task6_GameFramework/wiki/Texture) <br />
+　　StatsDisplay <br />
 　　TriangleData <br />
+　__text__ <br />
+　　[TextField](https://github.com/stzhyeyun/Task6_GameFramework/wiki/TextField) <br />
+　__Texture__ <br />
+　　[Texture](https://github.com/stzhyeyun/Task6_GameFramework/wiki/Texture) <br />
+　　TextureUtil <br />
 　__utils__ <br />
 　　Circle <br />
 　　Color <br />
 　　Copy <br />
 　　PivotType <br />
-　　TextureUtil <br />
