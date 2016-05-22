@@ -10,5 +10,31 @@ __trolling__ <br />
 　　Component <br />
 　　ComponentType <br />
 　　DisplayComponent <br />
-
-
+　__core__ <br />
+　　ColliderManager <br />
+　　Disposer <br />
+　　SceneManager <br />
+　　TouchManager <br />
+　　Trolling <br />
+　__event__ <br />
+　　TouchPhase <br />
+　　TrollingEvent <br />
+　__media__ <br />
+　　Sound <br />
+　　SoundManager <br />
+　__object__ <br />
+　　GameObject <br />
+　　Scene <br />
+　　Stage <br />
+　__rendering__ <br />
+　　Painter <br />
+　　Program <br />
+　　RenderState <br />
+　　Texture <br />
+　　TriangleData <br />
+　__utils__ <br />
+　　Circle <br />
+　　Color <br />
+　　Copy <br />
+　　PivotType <br />
+　　TextureUtil <br />
