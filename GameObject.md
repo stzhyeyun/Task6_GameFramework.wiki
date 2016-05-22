@@ -45,6 +45,22 @@ GameObject를 인자로 받으며, 오브젝트간의 트루구조를 형성할 
 GameObject와 정수를 인자로 받아옵니다.  
 child를 Vector의 길이가 index보다 길다면 해당 위치에 child를 추가시킵니다.  
   
+### setChildProperty(child:GameObject, index:uint):void  
+GameObject와 정수를 인자로 받아옵니다.  
+Vector의 길이가 index보다 길고 child가 Vector안에 존재한다면 해당위치로 child를 이동시킵니다.  
+  
+### switchChildsProperty(child1:GameObject, child2:GameObject):void  
+GameObject 두개를 인자로 받아옵니다.  
+받아온 두개의 GameObject가 모두 Vector에 들어가 있을 경우 Vector에서 두 GameObject의 위치를 교체합니다.  
+  
+### getChildIndex(child:GameObject):int  
+인자로 받은 GameObject가 children(Vector)에서 가지는 인덱스 값을 반환합니다.  
+인자로 받은 GameObject가 Vector에 존재하지 않는 경우 -1이 반환됩니다.  
+  
+### getChild(index:uint):GameObject  
+children(Vector)에서 인자로받은 index값에 존재하는 GameObject를 반환합니다.  
+index의 값이 children(Vecotr)의 길이보다 크다면 null값이 반환됩니다.  
+  
 ### removeChildAt(index:uint):void  
 정수값을 인자로 받아오며 Vector의 길이가 index보다 길다면 해당 위치의 child를 제거합니다.  
   
@@ -59,10 +75,7 @@ parent의 Vector에서 해당객체(this)를 제거합니다.
   
 ### dispose():void  
 이 GameObject를 정지시킵니다.(이 때 이벤트 리스너를 반드시 미리 제거해주시기 바랍니다.)  
-dispose방법은 Disposer에 자신을 등록시키며, Disposer는 다음 프레임 시작 전에 등록된 모든 객체를 제거하게됩니다.  
-  
-### render():void  
-GameObject가 visable이 true이면서 랜더링이 가능한 객체라면 화면에 렌더링을 하게됩니다.  
+dispose방법은 Disposer에 자신을 등록시키며, Disposer는 다음 프레임 시작 전에 등록된 모든 객체를 제거하게됩니다.   
   
 ### transition(nextStateName:String):void  
 GameObject가 가진 Component중에서 애니메이터에게 지정 상태로 전이하도록 합니다.  
@@ -75,7 +88,7 @@ GameObject가 가진 Component중에서 애니메이터에게 지정 상태로 �
 객체의 x,y,width,height값을 가지는 Rectangle을 반환합니다.  
   
 ### getGlobalRect():Rectangle  
-객체가 전체좌표에서 가지게되는 x,y,width,height값을 가지는 Rectangle을 반환합니다.  
+객체가 전체좌표에서 가지게되는 사각형을 가지는 Rectangle을 반환합니다.  
   
 ### getGlobalPoint():Point  
 객체가 전체좌표에서 가지게되는 x,y값을 가지는 Point를 반환합니다.  
@@ -83,8 +96,11 @@ GameObject가 가진 Component중에서 애니메이터에게 지정 상태로 �
 ### getBound():Rectangle  
 해당 객체와 children까지 포함한 범위를 가지는 Rectangle을 반환합니다.  
   
-### getScaleXToGlobal():Number  
+### getGlobalScaleX():Number  
 객체의 scaleX값을 반환합니다.(이 때 부모의 scaleX값까지 모두 계산되어 반환됩니다.)  
   
-### getScaleYToGlobal():Number  
+### getGlobalScaleY():Number  
 객체의 scaleY값을 반환합니다.(이 때 부모의 scaleY값까지 모두 계산되어 반환됩니다.)  
+  
+### blendColor(red:Number, green:Number, blue:Number):void  
+GameObject에 븐랜딩 될 색상을 결정합니다.  
