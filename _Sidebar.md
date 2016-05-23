@@ -4,14 +4,14 @@ __trolling__ <br />
 　　　[Animator](https://github.com/stzhyeyun/Task6_GameFramework/wiki/Animator) <br />
 　　　[State](https://github.com/stzhyeyun/Task6_GameFramework/wiki/State) <br />
 　　__graphic__ <br />
-　　　Image <br />
+　　　[Image](https://github.com/stzhyeyun/Task6_GameFramework/wiki/Image) <br />
 　　__physics__ <br />
-　　　Collider <br />
-　　Component <br />
-　　ComponentType <br />
-　　DisplayComponent <br />
+　　　[Collider]((https://github.com/stzhyeyun/Task6_GameFramework/wiki/Collider) <br />
+　　[Component](https://github.com/stzhyeyun/Task6_GameFramework/wiki/Component) <br />
+　　[ComponentType](https://github.com/stzhyeyun/Task6_GameFramework/wiki/ComponentType) <br />
+　　[DisplayComponent](https://github.com/stzhyeyun/Task6_GameFramework/wiki/DisplayComponent) <br />
 　__core__ <br />
-　　ColliderManager <br />
+　　[ColliderManager](https://github.com/stzhyeyun/Task6_GameFramework/wiki/ColliderManager) <br />
 　　[Disposer](https://github.com/stzhyeyun/Task6_GameFramework/wiki/Disposer) <br />
 　　[SceneManager](https://github.com/stzhyeyun/Task6_GameFramework/wiki/SceneManager) <br />
 　　Stage <br />
@@ -21,8 +21,8 @@ __trolling__ <br />
 　　TouchPhase <br />
 　　[TrollingEvent](https://github.com/stzhyeyun/Task6_GameFramework/wiki/TrollingEvent) <br />
 　__media__ <br />
-　　Sound <br />
-　　SoundManager <br />
+　　[Sound](https://github.com/stzhyeyun/Task6_GameFramework/wiki/Sound) <br />
+　　[SoundManager](https://github.com/stzhyeyun/Task6_GameFramework/wiki/SoundManager) <br />
 　__object__ <br />
 　　[GameObject](https://github.com/stzhyeyun/Task6_GameFramework/wiki/GameObject) <br />
 　　[Scene](https://github.com/stzhyeyun/Task6_GameFramework/wiki/Scene) <br />
@@ -40,7 +40,7 @@ __trolling__ <br />
 　　[Texture](https://github.com/stzhyeyun/Task6_GameFramework/wiki/Texture) <br />
 　　TextureUtil <br />
 　__utils__ <br />
-　　Circle <br />
+　　[Circle](https://github.com/stzhyeyun/Task6_GameFramework/wiki/Circle) <br />
 　　Color <br />
 　　Copy <br />
 　　PivotType <br />
