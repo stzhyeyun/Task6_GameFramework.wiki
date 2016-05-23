@@ -6,7 +6,7 @@ __trolling__ <br />
 　　__graphic__ <br />
 　　　[Image](https://github.com/stzhyeyun/Task6_GameFramework/wiki/Image) <br />
 　　__physics__ <br />
-　　　[Collider]((https://github.com/stzhyeyun/Task6_GameFramework/wiki/Collider) <br />
+　　　[Collider](https://github.com/stzhyeyun/Task6_GameFramework/wiki/Collider) <br />
 　　[Component](https://github.com/stzhyeyun/Task6_GameFramework/wiki/Component) <br />
 　　[ComponentType](https://github.com/stzhyeyun/Task6_GameFramework/wiki/ComponentType) <br />
 　　[DisplayComponent](https://github.com/stzhyeyun/Task6_GameFramework/wiki/DisplayComponent) <br />
