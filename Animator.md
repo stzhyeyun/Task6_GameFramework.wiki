@@ -14,6 +14,16 @@ currentState :
 
 ### public override function getRenderingResource():Texture
 
-### 
+### public function addState(state:State):void
 
-### 
+### public function removeState(stateName:String):void
+
+### public function getState(name:String):State
+
+### public function setState(name:String, editedState:State):void
+
+### public function transition(nextStateName:String):void
+
+### public function freeze(freeze:Boolean):void
+
+### public function get currentState():String
